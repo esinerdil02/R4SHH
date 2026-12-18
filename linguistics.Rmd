@@ -1,0 +1,77 @@
+---
+title: "R Notebook"
+output: html_notebook
+---
+
+This is an [R Markdown](http://rmarkdown.rstudio.com) Notebook. When you execute code within the notebook, the results appear beneath the code. 
+
+Try executing this chunk by clicking the *Run* button within the chunk or by placing your cursor inside it and pressing *Cmd+Shift+Enter*. 
+
+```
+{.r .cell-code}
+# your R code here  
+2 + 2 
+```
+
+Add a new chunk by clicking the *Insert Chunk* button on the toolbar or by pressing *Cmd+Option+I*.
+
+When you save the notebook, an HTML file containing the code and output will be saved alongside it (click the *Preview* button or press *Cmd+Shift+K* to preview the HTML file). 
+
+The preview shows you a rendered HTML copy of the contents of the editor. Consequently, unlike *Knit*, *Preview* does not run any R code chunks. Instead, the output of the chunk when it was last run in the editor is displayed.
+
+
+```{r}
+2+2
+2*7
+a <- 2
+a
+'David'
+```
+```{r}
+# Global options  
+options(stringsAsFactors = FALSE)   # keep character variables as text  
+options(scipen = 100)               # avoid scientific notation  
+options(max.print = 100)            # limit printed output  
+  
+# Load packages  
+library(dplyr)  
+library(ggplot2)  
+```
+```{r}
+# Create a numeric object  
+my_number <- 42  
+  
+# Create a character (text) object  
+my_name <- "linguistics"  
+  
+# Create a logical object  
+is_true <- TRUE  
+my_baby <- "david"
+my_fav_singer <- "Rosalia"
+my_sister <- "ayliş"
+my_fav_song <- "reliquia"
+my_fav_class <- "mind_and_brain"
+  
+# View an object by typing its name  
+my_number  
+my_name
+is_true
+my_baby
+my_fav_singer
+my_sister
+my_fav_song
+my_fav_class
+```
+```{r}
+# sqrt() takes a number and returns its square root  
+sqrt(144)  
+# nchar() counts the characters in a string  
+nchar("davicito") - sqrt(144)
+```
+```{r}
+"R version 4.4.1 (2024-06-14)"
+```
+
+
+
+
